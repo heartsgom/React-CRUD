@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+main {
+    @apply pt-20
+}
+
+.btn {
+    @apply max-w-max h-9 flex items-center gap-2 px-4 rounded-xl font-medium text-sm ring-1 ring-zinc-50/5 ring-inset transition-[background-color]
+}
+
+.btn-outline {
+    @apply h-11 bg-sky-400 text-zinc-950 hover:bg-sky-300 active:bg-sky-400
+}
+
+.text-field {
+    @apply outline-none max-w-[50ch] px-3 py-2 text-sm rounded-xl ring-1 ring-inset ring-black transition-shadow focus:ring-2
+}
